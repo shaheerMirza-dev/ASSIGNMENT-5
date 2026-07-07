@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<head>
+    <title>JavaScript Arrays Methods Assignment</title>
+</head>
+<body>
+    <center>
+    <h1> Arrays Methods</h1>
+    <div id="container"></div>
+    </center>
+    <script>
+        let container = document.querySelector("#container")
+
+                                                                                                 // Question 1 
+
+        container.innerHTML += "<h2>Question 1</h2>"
+        let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"]
+        cities.push("Multan", "Hyderabad")
+        for (let i = 0; i < cities.length; i++) {
+            container.innerHTML += cities[i] + "<br>"}
+
+                                                                                                       // Question 2 
+
+        container.innerHTML += "<hr><h2>Question 2</h2>"
+        let foods = ["Pizza", "Burger", "Biryani", "Pasta", "Fries", "Sandwich"]
+        foods.pop()
+        for (let i = 0; i < foods.length; i++) {
+            container.innerHTML += foods[i] + "<br>" }
+
+                                                                                                              // Question 3 
+
+        container.innerHTML += "<hr><h2>Question 3</h2>"
+        let colors = ["Red", "Blue", "Green", "Yellow", "Black"]
+        colors.shift()
+        for (let i = 0; i < colors.length; i++) {
+            container.innerHTML += colors[i] + "<br>"}
+
+                                                                                                                    // Question 4 
+
+        container.innerHTML += "<hr><h2>Question 4</h2>"
+        let languages = ["JavaScript", "Python", "Java", "C++", "PHP"]
+        languages.unshift("HTML", "CSS")
+        for (let i = 0; i < languages.length; i++) {
+            container.innerHTML += languages[i] + "<br>"}
+
+                                                                                                                           // Question 5 
+
+        container.innerHTML += "<hr><h2>Question 5</h2>"
+        let fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes", "Guava", "Kiwi", "Peach"]
+        let newFruits = fruits.slice(2, 6)
+        container.innerHTML += "<b>Original Array</b><br>"
+        for (let i = 0; i < fruits.length; i++) {
+            container.innerHTML += fruits[i] + "<br>"}
+        container.innerHTML += "<br><b>Copied Array</b><br>"
+        for (let i = 0; i < newFruits.length; i++) {
+            container.innerHTML += newFruits[i] + "<br>"}
+
+                                                                                                                                  // Question 6 
+
+        container.innerHTML += "<hr><h2>Question 6</h2>"
+        let animals = ["Cat", "Dog", "Cow", "Goat", "Horse", "Camel", "Elephant"]
+        animals.splice(2, 0, "Lion", "Tiger")
+        for (let i = 0; i < animals.length; i++) {
+            container.innerHTML += animals[i] + "<br>"}
+
+                                                                                                                                               // Question 7 
+
+        container.innerHTML += "<hr><h2>Question 7</h2>"
+        let cars = ["Toyota", "Honda", "BMW", "Audi", "Kia", "Suzuki"]
+        cars.splice(2, 2)
+        for (let i = 0; i < cars.length; i++) {
+            container.innerHTML += cars[i] + "<br>"}
+
+                                                                                                                                                               // Question 8
+
+        container.innerHTML += "<hr><h2>Question 8</h2>"
+        let subjects = ["English", "Math", "Physics", "Chemistry", "Urdu", "Biology"]
+        subjects.splice(1, 1, "Computer Science")
+        for (let i = 0; i < subjects.length; i++) {
+            container.innerHTML += subjects[i] + "<br>"}
+
+                                                                                                                                                    // Question 9 
+
+        container.innerHTML += "<hr><h2>Question 9</h2>"
+        let students = ["Ali", "Hamza", "Bilal", "Usman", "Ayan", "Saad", "Zain", "Hassan", "Daniyal", "Huzaifa"]
+        students.push("Umer", "Rehan")
+        students.shift()
+        students.unshift("Ahmed")
+        students.pop()
+        for (let i = 0; i < students.length; i++) {
+            container.innerHTML += students[i] + "<br>"}
+
+                                                                                                                                       // Question 10 
+
+        container.innerHTML += "<hr><h2>Question 10</h2>"
+        let mobiles = ["Samsung", "Vivo", "Oppo", "Realme", "Infinix", "Tecno", "Xiaomi", "Nokia"]
+        mobiles.push("OnePlus")
+        mobiles.shift()
+        mobiles.unshift("Apple")
+        let mobileCopy = mobiles.slice(mobiles.length - 4)
+        mobiles.splice(3, 0, "Nothing")
+        container.innerHTML += "<b>Updated Array</b><br>"
+        for (let i = 0; i < mobiles.length; i++) {
+            container.innerHTML += mobiles[i] + "<br>"}
+        container.innerHTML += "<br><b>Copied Array</b><br>"
+        for (let i = 0; i < mobileCopy.length; i++) {
+            container.innerHTML += mobileCopy[i] + "<br>"}
+
+                                                                                                                          // Bonus Challenge 
+
+        container.innerHTML += "<hr><h2>Bonus Challenge</h2>"
+        let numbers = [10,20,30,40,50,60,70,80,90,100]
+        numbers.push(100,200)
+        numbers.shift()
+        numbers.unshift(0)
+        let middleNumbers = numbers.slice(3,8)
+        numbers.splice(3,1,999)
+        container.innerHTML += "<b>Final Array</b><br>"
+        for(let i=0;i<numbers.length;i++){
+            container.innerHTML += numbers[i] + "<br>"}
+        container.innerHTML += "<br><b>Copied Array</b><br>"
+        for(let i=0;i<middleNumbers.length;i++){
+            container.innerHTML += middleNumbers[i] + "<br>"}
+
+    </script>
+</body>
+</html>
